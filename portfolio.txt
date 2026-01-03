@@ -1,0 +1,9 @@
+User: Jyotshna
+Balance: 7200.0
+
+Portfolio:
+GOOG : 1
+
+Transactions:
+Sat Jan 03 12:38:39 IST 2026 | BUY | GOOG | Qty: 2 | Price: 2800.0
+Sat Jan 03 12:38:57 IST 2026 | SELL | GOOG | Qty: 1 | Price: 2800.0
